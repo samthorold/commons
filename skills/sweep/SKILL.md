@@ -1,6 +1,6 @@
 ---
 name: sweep
-description: Run the recurring Sweep of the Commons: promote, reject or drop the Lessons in the inbox one Guide at a time, review Known traps against their *remove when*, and record the Propagation each Revision needs. Use when user says "sweep", "run the sweep", "process lessons", "clear the inbox", or wants the Commons brought up to date with what Adopters have learned.
+description: Run the recurring Sweep of the Commons: promote, reject or drop the Lessons in the inbox one Guide at a time, review Known traps against their *remove when*, check that each Adopter's Imported Guides apply to it, and record the Propagation each Revision needs. Use when user says "sweep", "run the sweep", "process lessons", "clear the inbox", or wants the Commons brought up to date with what Adopters have learned.
 ---
 
 # Sweep
@@ -11,9 +11,10 @@ The owner is present, so give every verdict as a recommendation the run acts on 
 
 ## Arguments
 
-- none: the whole inbox, then Known traps if the last traps pass is more than a month old.
+- none: the whole inbox, then Known traps and Imports, each if its last pass is more than a month old.
 - a Guide (`model-calls`, `web-apps`, …): only that Guide's Lessons.
 - `traps`: only the Known traps pass.
+- `imports`: only the Imports pass.
 
 ## Startup
 
@@ -65,9 +66,19 @@ Every Known trap in the Guides, in their detail files (some have a `## Known tra
 
 Commit removals per Guide, as above.
 
+## Imports
+
+Every Imported Guide costs context in every session of the Adopter that Imports it, so each Import has to earn its place. For each Archetype or Stack Guide an Adopter Imports (`grep -rn --include=CLAUDE.md "commons/guides/" ~/Projects --exclude-dir=.git --exclude-dir=commons --exclude-dir=worktrees`; the Guides the dotfiles Import for everyone are out of this pass):
+
+- **Does the Adopter sit in the Guide's Scope?** Read the Scope line against what the repo is, from its `CLAUDE.md`, its design and its code, not from its name or Group. A Scope that takes in a kind of project its Stances don't fit is a Revision of the Scope, not a reason to keep the Import.
+- **Do the Guide's Stances bite there?** Name one place in the repo where each would change a decision. An Import none of whose Stances bites is a candidate to remove, or to narrow to the part of the repo it covers.
+- **Is an Import missing?** An Adopter in a Guide's Scope without its Import is Drift, unless its `CLAUDE.md` records a Deviation.
+
+Draft one issue per Adopter whose Imports should change, and open them once the owner agrees, as for Propagation.
+
 ## Completion
 
-1. **Report on the sweep's issue** in one comment: per Guide, what was promoted, rejected, dropped and left waiting (with commits), the grills recommended, the traps reviewed, and the Propagation issues opened.
+1. **Report on the sweep's issue** in one comment: per Guide, what was promoted, rejected, dropped and left waiting (with commits), the grills recommended, the traps reviewed, the Imports reviewed, and the Propagation issues opened.
 2. **Do a Lesson pass on the Sweep itself** (the four Signals): where this Skill, the Lessons README or the format got in the way, record a Lesson addressed to it. The next Sweep promotes it.
 
 ## Rules
