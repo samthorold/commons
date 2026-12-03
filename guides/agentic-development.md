@@ -27,7 +27,7 @@ Each Stance's *How to apply* and the full text of its Why, and the Conventions f
 
 ## Agents in parallel
 
-**Before launching an agent or writing its brief, when one hands back, or, as a sub-agent, before opening an issue or saving a document, read [agents in parallel](agentic-development/agents-in-parallel.md).** It decides one worktree and branch per agent, what a brief carries (the workflow rules, the detail files its job triggers, any act gated on the owner's say, with its cap), when slices run in parallel or in sequence, what goes back on a returned PR, and that the launcher opens follow-ups and cleans up.
+**Before launching an agent or writing its brief, when one hands back, before timing a run, or, as a sub-agent, before opening an issue or saving a document, read [agents in parallel](agentic-development/agents-in-parallel.md).** It decides one worktree and branch per agent, what a brief carries (the workflow rules, the detail files its job triggers, any act gated on the owner's say, with its cap, how paths outside the worktree are committed), when slices run in parallel or in sequence, what goes back on a returned PR, and that the launcher opens follow-ups and cleans up.
 
 ## Idle sweeps
 
