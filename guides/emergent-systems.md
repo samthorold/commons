@@ -4,7 +4,7 @@
 
 How hypotheses about the end state are declared and read is the Project knowledge Guide's end-state Stance; this Guide says what is particular to systems whose hypotheses are about emergent behaviour.
 
-Each Stance's *How to apply* and the full text of its Why live in their own files under `~/.claude/commons/guides/emergent-systems/`, and this Guide says when to read each. Links are relative to this file.
+Each Stance's *How to apply* and the full text of its Why, and the Conventions for one job, live in their own files under `~/.claude/commons/guides/emergent-systems/`, and this Guide says when to read each. Links are relative to this file.
 
 ## Stance: the model never contains its phenomena
 
@@ -19,6 +19,10 @@ Each Stance's *How to apply* and the full text of its Why live in their own file
 - **Why:** an emergent finding inherits every error in what it emerges from, and no reading of the finding can tell.
 - **How to apply:** before stating or reading a hypothesis about the substrate or a phenomenon, or changing the substrate, read [the substrate is a part of the end state](emergent-systems/substrate-is-part-of-the-end-state.md).
 - **What would change our mind:** a substrate so simple that its behaviour is derivable, where the exact tests are enough.
+
+## Running the model for readings
+
+- **Before comparing options on shared seeds, or sizing or briefing a sweep of runs, read [runs](emergent-systems/runs.md).** It decides that a shared seed's draws are keyed by item, so they stay aligned once runs diverge, and that a sweep is sized by a pilot of its worst cell run to its settled state.
 
 ## Lessons
 
