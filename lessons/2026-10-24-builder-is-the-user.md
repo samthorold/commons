@@ -2,7 +2,7 @@
 address: guides/project-knowledge/end-state.md
 origin: samthorold/go-slow#8
 signal: gap
-waiting: a second Adopter whose user is its builder, or this Adopter's first quiet-window reading
+waiting: the grill on the end-state Stance (portfolio#46)
 ---
 
 When an Adopter's only user is also its builder, **the owner's own feedback, kept in the product's data and typed by kind, is a derived instrument** for the parts under the top hypothesis. In a domain the project defines itself (the owner's interests), it serves where no outside ground truth exists. Its known error is that less feedback looks like improvement, so those readings hold only while the top is not refuted.

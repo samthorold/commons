@@ -2,6 +2,7 @@
 address: guides/ventures.md
 origin: samthorold/portfolio@b013e98
 signal: gap
+waiting: the grill on a ventures Guide (portfolio#49)
 ---
 
 Projects whose aim is a business rather than a system (a venture: possibly software, possibly physical goods) share approach that no Guide holds, because the Map's Archetypes are shapes of systems. What surfaced in two ventures' strategy work:
