@@ -11,6 +11,8 @@ How agents branch, catch up with `main`, resolve conflicts and work in parallel 
 
 ## Startup
 
+0. **Work from the repo's checkout.** If the session didn't start in the repo whose issues you'll grind (the user named a repo, or the working directory isn't a git repo), `cd` into its primary checkout first: the harness makes each agent's worktree from the session's working directory, not from the repo the issues belong to, and outside a git repo the first worktree agent fails ("Cannot create agent worktree: not in a git repository").
+
 1. **Check for a user-supplied list first.** If the user included specific issue numbers in their invocation (e.g., "grind #12 #15 #20"), use exactly those issues — skip the fetch-and-ask step entirely and go straight to step 4.
 
 2. Otherwise, fetch the open `ready` issues (the Global Guide's *Issues* Conventions; epics, `needs-design` and the unlabelled backlog are not on the list):
@@ -48,7 +50,7 @@ If a test command must start in a package's directory (`flutter test`, `dart tes
 
 Read every issue on the worklist, then decide which can run together:
 
-- **Sequence an issue after another** when its design depends on the other's outcome: it says it's blocked by it, extends what the other introduces, or would be designed differently once the other lands.
+- **Sequence an issue after another** when its design depends on the other's outcome: it says it's blocked by it, extends what the other introduces, or would be designed differently once the other lands. An issue whose acceptance criteria use something the other introduces depends on it too ([agents in parallel](~/.claude/commons/guides/agentic-development/agents-in-parallel.md), *slices that touch the same files*).
 - **Otherwise run it in parallel**, even when issues touch the same files, except where the Agentic development Guide's [agents in parallel](~/.claude/commons/guides/agentic-development/agents-in-parallel.md) (*slices that touch the same files*) says to sequence: issues that regenerate the same recorded model runs.
 - **Cap how many run at once** by what the full check costs, as [agents in parallel](~/.claude/commons/guides/agentic-development/agents-in-parallel.md) (*each worktree builds its own environment*) says: the full test run's duration from Test Discovery is the guide to how heavy each agent is. When unsure, start with two or three.
 
@@ -227,7 +229,7 @@ Then clean up after the agent ([agents in parallel](~/.claude/commons/guides/age
 
 **Check the PR's closing references** before merging (see the Guide's trap on closing keywords): `gh pr view <PR-NUMBER> --json closingIssuesReferences --jq '[.closingIssuesReferences[].number]'` should list only the issue being worked. If it lists others, edit the PR body (`gh pr edit <PR-NUMBER> --body-file <file>`) to reword them before merging.
 
-After each merge, other open PRs from this run may be behind `main`. When you come to merge one, if it's behind, run `gh pr update-branch <PR-NUMBER>` and wait for checks again. If that fails on a conflict, send the PR back to its sub-agent (`SendMessage` to its name) to merge `main` in and resolve as [catching up with `main`](~/.claude/commons/guides/agentic-development/catching-up-with-main.md) says, then merge once it's green.
+After each merge, other open PRs from this run may be behind `main`. When you come to merge one, if it's behind, run `gh pr update-branch <PR-NUMBER>` and wait for checks again. Update only the PR you are about to merge, never all the waiting ones at once: where the `main` ruleset requires a branch to be up to date (the Global Guide's [repo settings](~/.claude/commons/guides/global/repo-settings.md)), `gh pr merge` refuses a green PR whose base is stale, so each merge makes the rest stale again and their new runs are wasted. If that fails on a conflict, send the PR back to its sub-agent (`SendMessage` to its name) to merge `main` in and resolve as [catching up with `main`](~/.claude/commons/guides/agentic-development/catching-up-with-main.md) says, then merge once it's green.
 
 **A PR that comes back needing more goes back only for a fix to what its issue asked** ([agents in parallel](~/.claude/commons/guides/agentic-development/agents-in-parallel.md), *a PR holds the change its slice asked for*). Anything further, merge what is sound and open a new issue for the rest; don't grow the PR by sending it back.
 
