@@ -105,7 +105,7 @@ Detection is best done as a separate pass at a natural checkpoint (e.g. the end 
 
 How an Adopter's system design says where it is going when that can't be known for sure.
 
-**End state**: what the system is meant to become, as its system design states it now. Always uncertain. It moves only when a hypothesis resolves, and only as a change to the system design.
+**End state**: what the system is meant to become, as its system design states it now. Always uncertain. It is either a **draft**, while the owner is still designing it and its hypotheses and reading rules are rewritten freely with the design, or **declared**, once the owner hands the design over to be worked on. Declared, it moves only when a hypothesis resolves, and only as a change to the system design. Only the owner moves it between the two, and a concept found wrong sends it back to draft.
 *Avoid:* goal, target, vision.
 
 **Hypothesis**: something a part of the end state rests on that isn't known to hold yet. The system design states it in the present tense, with no status. It names the part of the end state it hangs from, and it has its own test.

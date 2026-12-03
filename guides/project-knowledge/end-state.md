@@ -6,7 +6,11 @@ How to apply the Stance *the system design states its end state as hypotheses*, 
 
 An end state is never certain. A mature project then drifts into local optimisation, each step judged against the last result instead of against where the work is going. Declaring rules before the readings makes that Drift visible as a declared value that changed with no design change. Status kept in the design would turn the design into a chronology.
 
+The same declared rules are what let work on the design go on in the background: an agent judges its own change against them, without the owner in the loop. Early in a design that guard costs more than it saves, because the concepts are still being found and iteration matters more than Drift; so the guard starts when the owner hands the design over.
+
 ## How to apply
+
+- **An end state is a draft until the owner declares it.** While the owner is designing in the loop, hypotheses, reading rules and thresholds are design like any other, rewritten freely as the concepts settle, and no reading binds them. The owner declares the end state when they have a design they want worked on, and the system design says which it is (draft or declared). From then on, everything below applies. When work on a declared design shows that a concept it rests on is wrong, the owner takes it back to draft, the hypotheses over the old concept are rewritten with the design, and it is declared again when it is ready to hand over. Only the owner moves an end state between draft and declared: an agent that finds a concept wrong reports it, and doesn't rewrite the hypotheses itself, since a rewrite on an agent's own judgement is the Drift the guard exists to catch.
 
 - Where the domain is sourced, a hypothesis is a domain phenomenon the model should reproduce, and its rule uses the domain's empirical range (supported inside it, refuted wholly outside, undecided if it straddles), citing the number rather than restating it. A threshold of our own is set only where the sources give none, and a hypothesis no source supports is a candidate to drop: unsourced hypotheses are the ones that drift.
 - Tests stay in the suite whatever the status. A status holds only for the implementation it was read on.
