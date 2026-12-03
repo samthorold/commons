@@ -21,11 +21,13 @@ The owner is present, so give every verdict as a recommendation the run acts on 
 2. **Inventory the inbox**, grouped by Address with each Lesson's age:
 
    ```
-   grep -H "^address:" ~/Projects/commons/lessons/2*.md
+   grep -r --exclude=README.md "^address:" ~/Projects/commons/lessons/
    ```
 
+   Commands here search directories rather than globs: the Bash tool runs zsh, where a glob that matches nothing fails the whole command (dotfiles `CLAUDE.md`, *Environment*).
+
    A Lesson addressed to a detail file (`guides/<guide>/<file>.md`) is in its Guide's group. Skip Lessons with a `waiting:` line whose condition still isn't met, and list them separately. A Lesson whose text sets its own condition ("promote once…") without a `waiting:` line is waiting too: add the line.
-3. **Present the plan**: the Guides in order of how many Lessons each has, most first. Flag a Guide with **three or more Lessons on one Stance**, or Lessons that contradict the Guide rather than add to it: that is a Guide still taking shape, and promoting one Lesson at a time would patch it over and over. Many Lessons on separate items are not a cluster; promote them. For a flagged Guide, recommend a `needs-design` issue for a grill (on the Portfolio repo, since it spans Adopters), with the Lessons listed, instead of promoting them here. A Lesson that arrives for a Guide already waiting on a grill is added to that issue. The owner may take the grill there and then.
+3. **Present the plan**: the Guides in order of how many Lessons each has, most first. Flag a Guide with **three or more Lessons on one Stance**, or Lessons that contradict the Guide rather than add to it: that is a Guide still taking shape, and promoting one Lesson at a time would patch it over and over. Many Lessons on separate items are not a cluster; promote them. For a flagged Guide, recommend a `needs-design` issue for a grill (on the Portfolio repo, since it spans Adopters), with the Lessons listed, instead of promoting them here. A Lesson that arrives for a Guide already waiting on a grill is added to that issue. The owner may take the grill there and then. For a large inbox, include the groups it splits into (*Parallel run*).
 4. **Track the plan**: one task per Guide in it, a separate `TaskCreate` call each, marked `in_progress` and `completed` as the run goes, so the owner can see where a long run is.
 
 ## Per Guide
@@ -39,15 +41,26 @@ Work through one Guide at a time, and finish each (committed and pushed) before 
    - **Waiting**: true as far as it goes, but its evidence is one Adopter and the Promotion depends on a second, or on a reading not yet taken. Add a `waiting: <condition>` line to its frontmatter. A Lesson that is still waiting **30 days** after it was written is decided at this Sweep, one way or the other: an inbox that keeps Lessons forever has become a reference.
    - Check the Address too: a Lesson may belong to a broader or narrower Guide than the one it names (*one home per rule*), or to a Guide that doesn't exist yet. A missing Guide goes on `MAP.md`'s Known Gaps. It may also belong outside the Commons: a fix to the machine's setup (a tool's config, a VM's size) or to the agent harness goes in the dotfiles, and a committed config there outranks any Guide line.
 3. **Present the verdicts** for this Guide in one table (Lesson, outcome, the text that will land, in a line), then apply them.
-4. **Write the Revision.** Check it against `CONTEXT.md` before committing: a Stance has all four parts, a Known trap has its *remove when*, nothing restates another Guide, and a trap sits as high on the ladder as it can. Then grep the Skills (`grep -rn "<phrase>" ~/Projects/commons/skills`) for copies of each rule the Revision changes: a copy drifts unseen, so update it, or better, turn it into a link wherever the Skill doesn't need the rule in hand. **The Commons is public**: generic wording, no private project names (they're in the Portfolio), Origins only in the Lesson files being deleted, not in Guide text.
+4. **Write the Revision.** Check it against `CONTEXT.md` before committing: a Stance has all four parts, a Known trap has its *remove when*, nothing restates another Guide, and a trap sits as high on the ladder as it can. A Promotion into a detail file is reached by its when-line (README, *Promotion*). Then grep the Skills for copies of each rule the Revision changes (README, *On touch*). **The Commons is public**: generic wording, no private project names (they're in the Portfolio), Origins only in the Lesson files being deleted, not in Guide text.
 5. **Commit** the Guide change and the deleted Lesson files together, straight to `main`, with each Lesson's outcome and reason in the message. Push.
-6. **Note the Propagation**: find the Guide's Adopters by their Import (`grep -rl "commons/guides/<guide>.md" ~/Projects/*/CLAUDE.md`) and say which are now behind. A Guide Imported by the dotfiles `CLAUDE.md` reaches every project without an Import, and a Skill is loaded from the Commons, so for those search the Adopters' docs instead (`grep -rli "<topic>" ~/Projects/*/CLAUDE.md ~/Projects/*/docs`): what falls behind is a Local copy or a Deviation the Revision has made stale. Draft one issue per Adopter, or one Portfolio issue if several need coordinating (Portfolio, *Where work is tracked*), and open them once the owner agrees.
+6. **Note the Propagation**: find the Guide's Adopters by their Import (`grep -rl --include=CLAUDE.md "commons/guides/<guide>.md" ~/Projects --exclude-dir=.git --exclude-dir=commons --exclude-dir=worktrees`) and say which are now behind. A Guide Imported by the dotfiles `CLAUDE.md` reaches every project without an Import, and a Skill is loaded from the Commons, so for those search the Adopters' docs instead (`grep -rli --include='*.md' "<topic>" ~/Projects --exclude-dir=.git --exclude-dir=commons --exclude-dir=worktrees`): what falls behind is a Local copy or a Deviation the Revision has made stale. Draft one issue per Adopter, or one Portfolio issue if several need coordinating (Portfolio, *Where work is tracked*), and open them once the owner agrees.
+
+## Parallel run
+
+An inbox too large for one session (both Sweeps of 50 or more Lessons have needed it) runs as groups of Guides, one agent each, every agent doing *Per Guide* for its own Guides and pushing straight to `main`. Launching, briefing and cleaning up follow the Agentic development Guide's [agents in parallel](~/.claude/commons/guides/agentic-development/agents-in-parallel.md); what a Sweep adds:
+
+- **You keep** *Startup*, the clusters held for a grill, the Known traps pass and *Completion*. Group by Guide, keeping a Skill with the Guide it depends on (`grind-issues` with Agentic development).
+- **Worktrees come from the Commons checkout.** The harness makes an agent's worktree from the session's working directory (as `grind-issues`, step 0), so start from inside the repo, or create the worktrees yourself and name each in its brief.
+- **Every brief names** the held clusters, which no group touches, and the one group (or you) that owns each file several groups could touch: `MAP.md`, `CONTEXT.md`, the dotfiles.
+- **Pushes loop**: `git fetch origin`, `git merge origin/main` (never rebase: [catching up with `main`](~/.claude/commons/guides/agentic-development/catching-up-with-main.md)), `git push origin HEAD:main`; on a rejection, again.
+- **A Lesson re-addressed to another group's Guide is reported, not left.** The owning group may already have finished, so the agent tells you and you route it, or decide it yourself at the end.
 
 ## Known traps
 
 Every Known trap in the Guides, in their detail files (some have a `## Known traps` section of their own; `grep -rln "Remove when" ~/Projects/commons/guides` lists every file with a trap), and in the dotfiles `CLAUDE.md`:
 
 - **Is its *remove when* met?** Check it against the world rather than recall: the installed tool's version, the upstream issue's state. If met, remove the trap (a Revision).
+- **Is its cause still right?** For a harness or machine trap, check the stated cause against the live environment (which shell the Bash tool runs, which version is installed), not only its *remove when*: a fix can work for the wrong reason, and the wrong reason hides the cause's other consequences.
 - **Can it move up the ladder** (`CONTEXT.md`, *Known traps are the weakest fix*)? Name the hook, CI check, Skill step or Convention that would replace it, and draft the issue that would build it.
 
 Commit removals per Guide, as above.
@@ -63,6 +76,6 @@ Commit removals per Guide, as above.
 - **Every Lesson ends deleted** (or explicitly waiting). What lasts is the Guide text, the commit message and the Origin.
 - **Read the Origin, don't trust the claim.** A Lesson is one agent's account; the evidence decides. Three cases where the Origin isn't enough:
   - **An Origin more than a few days old** can be behind the Adopter, which kept working on the mechanism after writing the Lesson. Read the Adopter's current implementation of it (its code or docs at `main`) beside the Origin, and promote the form that is running. This holds for a grill on a Guide's Lessons too.
-  - **A claim about an external tool's behaviour** is checked against the tool's own documentation too: an Origin can agree with a wrong fix (*domain claims come from sources*, Project knowledge Guide: [domain claims](~/.claude/commons/guides/project-knowledge/domain-claims.md)).
+  - **A claim about an external tool's behaviour** is checked against the tool's own documentation too: an Origin can agree with a wrong fix (*domain claims come from sources*, Project knowledge Guide: [domain claims](~/.claude/commons/guides/project-knowledge/domain-claims.md)). For a tool installed on the machine, also run it and compare its version with what the project needs: a stale tool can be the real cause, with Origin and docs both looking consistent.
   - **An Origin that doesn't show the claim** (a sub-agent's trap, citing the PR it was working on) leaves the mechanism as the evidence: check it directly.
 - **Public repo.** Check each diff for private details before pushing.
