@@ -13,6 +13,8 @@ Walk only the branches the first slices depend on, above all on a build that has
 
 Ask the questions one at a time, waiting for feedback on each question before continuing.
 
+Before asking, check that every mechanism the question presumes (a cap, a trigger such as "when an item arrives") was stated by me or is in the docs. Anything else is your proposal: offer it on its own, never folded into another question, where a "yes" would read as agreeing to it. Leave sizing and performance to the slice that can measure them.
+
 If a question can be answered by exploring the codebase, explore the codebase instead.
 
 If the grill was about an issue ("grill #42"), end it by rewriting the issue's body as the slice contract and labelling it `ready` (the Global Guide's *Issues* Conventions), or, if it turned out to be several slices, by handing over to `/to-issues`.

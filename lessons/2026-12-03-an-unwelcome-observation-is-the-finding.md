@@ -1,7 +1,0 @@
----
-address: skills/open-session
-origin: samthorold/explorers#928
-signal: gap
----
-
-When an open session uncovers an observation the project would rather not have (a part of the system that was designed but never built, or a whole that was never defined), the agent tends to answer each new angle on it with a candidate resolution: a rule that reconciles two concepts, or a reframing that makes the gap look like a boundary choice. In one session the owner rejected several in a row as "solutionising around an observation we didn't like". Each candidate was plausible, and each moved the discussion on to whether the candidate was right, away from the gap underneath. The agent also labelled plain facts "tensions", which invited more resolving. The Skill encourages this: "light recommendations are fine" and "your attempts get rejected, and that is the work" read as permission to keep proposing. The Skill should say: when the owner names something as not yet identified, or a check shows the design and the built system disagree, record it plainly as a finding, with its evidence and no candidate attached, unless the owner asks for one. Call something a tension only when two concepts actually pull against each other. When folding the session into an issue, lead with the observation and list the open questions without answers, so the next session starts from the gap rather than from a candidate.
