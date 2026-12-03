@@ -99,7 +99,7 @@ The project's Archetype Guide (e.g. for discrete event simulation), where there 
 
 ### Challenge against the end state
 
-The design states its end state as hypotheses (the Project knowledge Guide's Stance, applied in [end state](~/.claude/commons/guides/project-knowledge/end-state.md); format in [SYSTEM-DESIGN-FORMAT.md](./SYSTEM-DESIGN-FORMAT.md)). Start from the register's Due rows, not from the last result. Then, as the session goes:
+The design states its end state as hypotheses (the Project knowledge Guide's Stance, applied in [end state](~/.claude/commons/guides/project-knowledge/end-state.md); format in [SYSTEM-DESIGN-FORMAT.md](./SYSTEM-DESIGN-FORMAT.md)). If the end state is declared, start from the register's Due rows, not from the last result; if it is a draft, its hypotheses are design to be grilled like the rest. A concept found wrong in a declared design is the owner's call to take it back to draft: say so, and don't rewrite its hypotheses unasked. Then, as the session goes:
 
 - A new mechanism: "Which part of the end state does this serve?" One that serves none is there for a local reason.
 - A new hypothesis: what's its source, its test, its reading rule (supported, refuted, undecided, with the error) and its review interval? One with no source is a candidate to drop.

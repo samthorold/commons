@@ -40,12 +40,13 @@ When the design changes, change the doc to describe the new present and delete t
 
 The Project knowledge Guide's Stance *the system design states its end state as hypotheses* says what this section is for, and its [end state](~/.claude/commons/guides/project-knowledge/end-state.md) how hypotheses and their reading rules are written, read and revised; the terms are in the Commons' `CONTEXT.md` (*End states and hypotheses*). Its shape:
 
+- **Whether it is a draft or declared**, in its first line: the one stage marker the section carries, set only by the owner.
 - **The end state as a tree of parts**, from the system's purpose at the top down to the mechanisms that realise each part. Where the design already maps phenomena or features to mechanisms (a coverage map), that map is the tree.
 - **Under each part, its hypotheses**, in the present tense. Where the domain is sourced, each is a domain phenomenon the model should reproduce.
-- **Beside each hypothesis, its reading rule**: the test that reads it, the panel or size (or stopping rule), what counts as supported, refuted and undecided, and how the instrument's error is treated. Plus the review interval, and which mechanisms make it Due when they change.
+- **Beside each hypothesis, its reading rule**: the test that reads it, the panel or size (or stopping rule), what counts as supported, refuted and undecided, how the instrument's error is computed and treated, and the derivation of any threshold of our own. Plus the review interval, and which mechanisms make it Due when they change.
 - **Nothing about status.** No "holds", "failed", "the null", last readings or dates: those are the register's.
 
-A refuted hypothesis changes this section, in the same change that records the reading in the register.
+Once declared, a refuted hypothesis changes this section, in the same change that records the reading in the register. In draft, the section is rewritten freely with the design.
 
 ## A note on parameter values
 

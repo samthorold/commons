@@ -68,7 +68,7 @@ Mark this issue's task `in_progress` via `TaskUpdate`. Then read the issue body 
 - **Already done**: the feature/fix already exists in the codebase. → Close with a comment explaining why, mark the task `completed`, move to next issue.
 - **Unclear**: not enough detail to implement. → Post a comment saying what design is missing; move the issue from `ready` to `needs-design`; mark the task `completed` (it's been processed), move to next issue. Issues sequenced after it may need re-planning.
 
-**If the Adopter keeps a register** (the Project knowledge Guide's end-state Stance; the review before a change is the Agentic development Guide's [Due hypotheses](~/.claude/commons/guides/agentic-development/due-hypotheses.md)), list the hypotheses an actionable issue will make Due: those whose Due mechanisms it touches, by the design's own rule. Split them by cost. **Cheap** ones are read by the full test command (the one run before committing). **Expensive** ones need anything beyond it: slow lanes, multi-seed instruments. The cheap ones go into the sub-agent's brief; the expensive ones are for the completion report. Nobody in the run defers or reads an expensive one: whether to read it now, defer it or revise the design is the owner's review, because a change deciding to defer the readings it made Due is the decision most open to Drift.
+**If the Adopter's end state is declared** (the Project knowledge Guide's end-state Stance; a draft has no register to keep; the review before a change is the Agentic development Guide's [Due hypotheses](~/.claude/commons/guides/agentic-development/due-hypotheses.md)), list the hypotheses an actionable issue will make Due: those whose Due mechanisms it touches, by the design's own rule. Split them by cost. **Cheap** ones are read by the full test command (the one run before committing). **Expensive** ones need anything beyond it: slow lanes, multi-seed instruments. The cheap ones go into the sub-agent's brief; the expensive ones are for the completion report. Nobody in the run defers or reads an expensive one: whether to read it now, defer it or revise the design is the owner's review, because a change deciding to defer the readings it made Due is the decision most open to Drift.
 
 **If the issue re-records model runs** (the Model calls Guide), read its [changing an act](~/.claude/commons/guides/model-calls/changing-an-act.md) before briefing: it says what the brief's budget holds, which runs need the owner's say up front, and which re-recording criteria aren't ready (such an issue is **Unclear**, above). A run the owner has said yes to goes into the brief with its cap, and one needed mid-run is a run the orchestrator makes itself ([agents in parallel](~/.claude/commons/guides/agentic-development/agents-in-parallel.md), *an act gated on the owner's say*). The brief names the Model calls detail files for the sub-agent to read.
 
@@ -103,7 +103,7 @@ which in your report.]
 
 [FULL ISSUE BODY AND RELEVANT COMMENTS]
 
-[IF THE ADOPTER KEEPS A REGISTER:
+[IF THE ADOPTER'S END STATE IS DECLARED:
 ## Hypotheses this change makes Due
 
 Cheap, read by the full test command: [LIST, or "none"]. When they

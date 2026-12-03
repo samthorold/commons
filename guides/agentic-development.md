@@ -23,7 +23,7 @@ Each Stance's *How to apply* and the full text of its Why, and the Conventions f
 - Every change goes through a branch and a PR, never straight to `main`.
 - **Before merging a PR, read [merging](agentic-development/merging.md).** It decides that a PR whose checks all pass is squash-merged without asking, release PRs included, and that agents merge only on green, never with failing or pending checks; and that merge authority is granted per repo, never globally.
 - **When a branch falls behind `main` or merging `main` into it conflicts, and before pushing a branch you merged `main` into, read [catching up with `main`](agentic-development/catching-up-with-main.md).** It decides that `main` is merged in, never rebased, that conflicts are resolved hunk by hunk, and the checks against `origin/main` before pushing.
-- **Before a change to an Adopter whose system design states an end state, read [Due hypotheses](agentic-development/due-hypotheses.md).** It decides that the change starts by reviewing the Due hypotheses it could affect.
+- **Before a change to an Adopter whose system design states a declared end state, read [Due hypotheses](agentic-development/due-hypotheses.md).** It decides that the change starts by reviewing the Due hypotheses it could affect.
 
 ## Agents in parallel
 
