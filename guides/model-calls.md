@@ -10,7 +10,7 @@ Each Stance's *How to apply*, headed by its Why in full, lives in its own file u
 
 - **Stance:** each act calls a provider-neutral port (one call, a batch, a conversation turn), and the provider's SDK and types stay inside its adapter. The model each act runs on is config, chosen per act by measuring candidates on the act's own fixtures, not by reputation.
 - **Why:** models change faster than the app and one act's best model isn't another's, so an act that knows its provider can't be measured against another, and the agent advising on the choice drifts toward its own vendor.
-- **How to apply:** before choosing, pinning or changing the model an act runs on (a new act's included), or setting an option its request sends, read [choosing a model](model-calls/choosing-a-model.md).
+- **How to apply:** before building or changing a provider's adapter, choosing, pinning or changing the model an act runs on (a new act's included), setting an option its request sends, or sizing what one call covers, read [choosing a model](model-calls/choosing-a-model.md).
 - **What would change our mind:** an act that depends on a feature only one provider has, where the port would have to pretend otherwise. The act then names the provider in the design, and says why.
 
 ## Stance: three tiers, and the suite never pays for a call
@@ -62,7 +62,7 @@ Each Stance's *How to apply*, headed by its Why in full, lives in its own file u
 
 - **Stance:** the running app keeps every model call it makes, the request exactly as sent and the response exactly as returned, for good and never rewritten, and each output points to the call that made it. The kept call names the output's judge (the act, its instructions' version, the model, the request's hash). Where the app keeps a model's judgements as its record, a new judge (another model, a new version of the instructions) judges what arrives from then on; the judgements made before stand, with their judge, and a view reads, for each thing judged, the newest judge that has judged it.
 - **Why:** when feedback says an output is wrong, only the request as sent says why, and re-judging the whole record on every change costs as much as the record is large.
-- **How to apply:** before building or changing how the app keeps calls and judgements, or switching, comparing or re-running an act's judge, read [kept calls](model-calls/kept-calls.md).
+- **How to apply:** before building or changing how the app keeps calls and judgements, renaming an act, or switching, comparing or re-running an act's judge, read [kept calls](model-calls/kept-calls.md).
 - **What would change our mind:** a record small enough, or judges cheap enough, that re-judging all of it on each change costs nothing worth planning around.
 
 ## Known traps
