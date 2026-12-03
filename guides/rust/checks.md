@@ -12,5 +12,6 @@ The shape is the Global Guide's *Checks and CI*; the Rust specifics are:
 
 ## CI (GitHub Actions)
 
+- The runner is `ubuntu-latest`, unless tests pin bits captured on another platform (the Guide's *Testing*): then the capture platform (`macos-15` for Apple silicon), with the reason in a comment on `runs-on`.
 - The `pre-commit` job: `rustup toolchain install` (reads the pin), `Swatinem/rust-cache`, `astral-sh/setup-uv` with `version` set to the uv release in use, `actions/cache` on `~/.cache/pre-commit` keyed on the hash of `.pre-commit-config.yaml`, then `uvx pre-commit@X.Y.Z run --all-files --show-diff-on-failure`.
 - The `push` to `main` paths are `Cargo.lock` and `rust-toolchain.toml`, which keep the cargo cache warm.
