@@ -118,7 +118,7 @@ How an Adopter's system design says where it is going when that can't be known f
 
 **Due**: a hypothesis that needs a reading. Either it has none under its current reading rule, its review interval (*N*) has passed, or what it was read on has changed. Due hypotheses are reviewed before any other change: read now, deferred with a reason, or the design revised.
 
-**Register**: the status of every hypothesis (supported, refuted, undecided, due), with its last reading. It is kept apart from the domain and the system design, and derived from tests and readings rather than written by hand. Status lives here and nowhere else. *Supported* means only that the hypothesis has survived its tests so far.
+**Register**: the status of every hypothesis (supported, refuted, undecided, due), with its last reading. It is kept apart from the domain and the system design, and derived from tests and readings rather than written by hand; a declared end state needs one that can be derived. Status lives here and nowhere else. *Supported* means only that the hypothesis has survived its tests so far.
 
 ## The Portfolio (outside the Commons)
 

@@ -42,7 +42,7 @@ Each Stance's *How to apply*, and the Conventions and Known traps for research, 
 - **Stance:** the system design states the end state and the hypotheses each part of it rests on (vocabulary: `~/.claude/commons/CONTEXT.md`, *End states and hypotheses*). Each hypothesis has its own test, and its reading rule and review interval are stated beside it in the system design; the test implements the rule. Status lives in a register derived from readings, never in the design.
 - **Why:** an end state is never certain, and without rules declared before the readings a project drifts into local optimisation, each step judged against the last result. Declared rules are also what let agents work on a design without the owner in the loop.
 - **How to apply:** before declaring an end state or sending it back to draft, declaring, revising or reading a hypothesis (its reading rule, its test), or building the register or how it learns what changed, read [end state](project-knowledge/end-state.md).
-- **What would change our mind:** registers that can't stay derived, for instance expensive instruments whose stored outputs go stale. Or reviews that cost more than the Drift they catch.
+- **What would change our mind:** designs that never reach a register that can be derived (expensive instruments whose stored outputs go stale), so they stay drafts while agents work on them. Or reviews that cost more than the Drift they catch.
 
 ## Stance: domain claims come from sources, not recall
 
