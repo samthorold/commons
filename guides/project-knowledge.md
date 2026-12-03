@@ -20,7 +20,7 @@ Each Stance's *How to apply*, and the Conventions and Known traps for research, 
 
   Underneath all three is the **ubiquitous language**, `CONTEXT.md` (or a `CONTEXT-MAP.md` pointing to one per context): what terms mean, with no design, implementation or decisions in it.
 - **Why:** each layer changes for a different reason, so mixing them makes every change touch everything.
-- **How to apply:** before writing to an Adopter's `CONTEXT.md` or docs, or creating a docs file, read [three layers](project-knowledge/three-layers.md).
+- **How to apply:** before writing to an Adopter's `CLAUDE.md`, `CONTEXT.md` or docs, or creating a docs file, read [three layers](project-knowledge/three-layers.md).
 - **What would change our mind:** a project with no domain beyond the software itself (a pure tool), where the domain layer stays empty; that's expected, not a Deviation.
 
 ## Stance: there is no decision-record layer
