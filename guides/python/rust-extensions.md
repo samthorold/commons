@@ -2,7 +2,7 @@
 
 The *Rust extensions* Conventions of [the Python Guide](../python.md#rust-extensions), which says when to read them. The Rust Guide's parts they build on are in [its tooling](../rust/tooling.md) and [its pre-commit and CI](../rust/checks.md).
 
-When part of a project needs compiled speed, it becomes a Rust extension in the same repo, with Python orchestrating. Reference implementation: `~/Projects/py-minimax-games` (`rust/`, `minimax_games._native`). Copy from it. The crate follows the Rust Guide; this section adds only what the Python+Rust cell needs.
+When part of a project needs compiled speed, it becomes a Rust extension in the same repo, with Python orchestrating. Reference implementation: `~/Projects/star-realms-bot` (`rust/`, `star_realms_bot._native`). Copy from it. The crate follows the Rust Guide; this section adds only what the Python+Rust cell needs.
 
 - **One crate, `rust/`, in maturin's mixed layout**: `[tool.maturin]` with `manifest-path = "rust/Cargo.toml"`, `module-name = "<pkg>._native"`, `python-source = "src"`. The Python package stays at `src/<pkg>/`. Make it a Cargo workspace only when a second engine arrives.
 - **maturin replaces `uv_build`** (`requires = ["maturin>=X.Y,<X.(Y+1)"]`). PyO3 behind a `python` cargo feature (enabled by `[tool.maturin] features`), so plain `cargo test` needs no Python. Build for the stable ABI from the minimum Python (`abi3-py3XX`), so one wheel per platform serves every version.
