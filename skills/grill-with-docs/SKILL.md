@@ -123,6 +123,6 @@ When something is resolved, update the appropriate layer immediately — don't b
 
 ### Write system design self-justifying
 
-Most resolutions land in the system-design layer. Write them as the Guide's Stance *system design justifies itself* says ([system design](~/.claude/commons/guides/project-knowledge/system-design.md)), in the present tense, using [SYSTEM-DESIGN-FORMAT.md](./SYSTEM-DESIGN-FORMAT.md). Domain claims go in only once grounded in sources (the Guide's *domain claims come from sources, not recall*: [domain claims](~/.claude/commons/guides/project-knowledge/domain-claims.md), and [research](~/.claude/commons/guides/project-knowledge/research.md) before briefing it).
+Most resolutions land in the system-design layer. Write them as the Guide's Stance *system design justifies itself* says ([system design](~/.claude/commons/guides/project-knowledge/system-design.md)), in the present tense, using [SYSTEM-DESIGN-FORMAT.md](./SYSTEM-DESIGN-FORMAT.md). Domain claims go in only once grounded in sources (the Guide's *existing thinking is read, not recalled*: [domain claims](~/.claude/commons/guides/project-knowledge/domain-claims.md), and [research](~/.claude/commons/guides/project-knowledge/research.md) before briefing it).
 
 </supporting-info>

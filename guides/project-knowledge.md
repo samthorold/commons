@@ -1,8 +1,15 @@
 # Project knowledge Guide
 
-**Reach:** every Stack, every Archetype. The topic is where an Adopter keeps what it knows: its language, its domain, its design and its code, and what never gets written down separately.
+**Reach:** every Stack, every Archetype. The topic is where an Adopter keeps what it knows: its scope, its language, its domain, its design and its code, and what never gets written down separately.
 
 Each Stance's *How to apply*, and the Conventions and Known traps for research, live in files under `~/.claude/commons/guides/project-knowledge/`, and each section says when to read its file. Links are relative to this file.
+
+## Stance: scope comes first
+
+- **Stance:** an Adopter has one scope, its purpose (vocabulary: `~/.claude/commons/CONTEXT.md`, *Scope*), set by the owner and agreed at the outset, in `docs/scope.md`, which its `CLAUDE.md` Imports. Everything comes from it: how far each layer reaches, the epics, and the scope of each open session and grill. A scope is a purpose, never a Stance or a strategy. A hypothesis-type scope states what would prove and what would refute its hypothesis before the work starts.
+- **Why:** with one purpose agreed up front, work it doesn't serve is visible when it's proposed, so Drift needs no machinery to define or catch; without one, nothing can say the work has wandered.
+- **How to apply:** before starting a project, writing or changing its `docs/scope.md`, opening an epic, or starting an open session or a grill, read [scope](project-knowledge/scope.md).
+- **What would change our mind:** scopes that keep being rewritten to fit what the work found, so that they stop bounding anything; or Drift that keeps recurring inside well-stated scopes, which would say prevention isn't enough on its own.
 
 ## Stance: durable knowledge goes in source control, not private memory
 
@@ -18,7 +25,7 @@ Each Stance's *How to apply*, and the Conventions and Known traps for research, 
   - **System design**: our opinion about how to model the domain (which rules we carry forward or simplify, which mechanisms are load-bearing, the concepts, relationships and functional forms), implementation-agnostic. Home: `docs/system-design/` (or `docs/`).
   - **Implementation**: the code. There is no documentation layer for it: if a fact lives in the code, the code is its home.
 
-  Underneath all three is the **ubiquitous language**, `CONTEXT.md` (or a `CONTEXT-MAP.md` pointing to one per context): what terms mean, with no design, implementation or decisions in it.
+  Underneath all three is the **ubiquitous language**, `CONTEXT.md` (or a `CONTEXT-MAP.md` pointing to one per context): what terms mean, with no design, implementation or decisions in it. The scope sets how far each layer reaches: the domain holds what the scope needs from the world, not the whole real system.
 - **Why:** each layer changes for a different reason, so mixing them makes every change touch everything.
 - **How to apply:** before writing to an Adopter's `CLAUDE.md`, `CONTEXT.md` or docs, or creating a docs file, read [three layers](project-knowledge/three-layers.md).
 - **What would change our mind:** a project with no domain beyond the software itself (a pure tool), where the domain layer stays empty; that's expected, not a Deviation.
@@ -37,18 +44,11 @@ Each Stance's *How to apply*, and the Conventions and Known traps for research, 
 - **How to apply:** before writing or revising a system-design doc, read [system design](project-knowledge/system-design.md).
 - **What would change our mind:** design docs that grow so long agents stop reading them; then split by area, but keep the present tense.
 
-## Stance: the system design states its end state as hypotheses
+## Stance: existing thinking is read, not recalled
 
-- **Stance:** the system design states the end state and the hypotheses each part of it rests on (vocabulary: `~/.claude/commons/CONTEXT.md`, *End states and hypotheses*). Each hypothesis has its own test, and its reading rule and review interval are stated beside it in the system design; the test implements the rule. Status lives in a register derived from readings, never in the design.
-- **Why:** an end state is never certain, and without rules declared before the readings a project drifts into local optimisation, each step judged against the last result. Declared rules are also what let agents work on a design without the owner in the loop.
-- **How to apply:** before declaring an end state or sending it back to draft, declaring, revising or reading a hypothesis (its reading rule, its test), or building the register or how it learns what changed, read [end state](project-knowledge/end-state.md).
-- **What would change our mind:** designs that never reach a register that can be derived (expensive instruments whose stored outputs go stale), so they stay drafts while agents work on them. Or reviews that cost more than the Drift they catch.
-
-## Stance: domain claims come from sources, not recall
-
-- **Stance:** every claim in the domain layer is grounded in sources first, cited, with a note of evidence quality: what was read in full, what only as an extract (a fetch tool's answer about a page, with the cited passages quoted, not the page read line by line) or an abstract, what was recalled rather than read, and what the sources leave open. Only then is it carried into the design.
-- **Why:** an agent's own reading of how the world works is fluent and often wrong, and a design built on it inherits the error with no trail back to check.
-- **How to apply:** before writing a domain claim, or offering categories in a design (an enum of roles, kinds or statuses), read [domain claims](project-knowledge/domain-claims.md); before briefing research, read [research](project-knowledge/research.md).
+- **Stance:** every claim in the domain layer, every claim about prior work, and every framework, model or paper cited in design work (a grill, an open session, a scope) is grounded in a source read first, cited, with a note of evidence quality: what was read in full, what only as an extract (a fetch tool's answer about a page, with the cited passages quoted, not the page read line by line) or an abstract, and what the sources leave open. Deferring to existing thinking is the default, not something done when asked. Only then is it carried into the design.
+- **Why:** an agent's own reading of how the world works, or of what others have written, is fluent and often wrong, and a design built on it inherits the error with no trail back to check. Labelling a citation "recalled" doesn't fix it: reading it does.
+- **How to apply:** before writing a domain claim, citing existing work in design work, or offering categories in a design (an enum of roles, kinds or statuses), read [domain claims](project-knowledge/domain-claims.md); before briefing research, read [research](project-knowledge/research.md).
 - **What would change our mind:** a domain the project defines itself (a game's rules), where the rules are the source.
 
 ## Research lands as an opinion and a signpost

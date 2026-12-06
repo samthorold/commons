@@ -17,11 +17,11 @@ Conventions used only for one job (setting up a repo, changing its settings, CI 
 
 - **Work is tracked in the repo's GitHub Issues**, through `gh`. A repo that tracks it elsewhere, or labels differently, records a Deviation in its `CLAUDE.md`.
 - **An open issue is in one of three states**, by what it needs next, not by who does it:
-  - `ready`: specified well enough to work on, by an agent or by the owner.
+  - `ready`: specified well enough to work on, by an agent or by the owner, with a clear scope: what it builds follows from the project's scope (Project knowledge Guide, *scope comes first*). An issue isn't marked `ready` until it has one. Agents work on their own only on `ready` issues.
   - `needs-design`: needs a design session with the owner (a grill) before it can be `ready`.
   - no state label: the backlog, not yet looked at or not scheduled. Nothing picks it up.
 - **An issue that won't be done is closed as *not planned*.** If the reason is worth knowing, it goes into the system-design docs, as part of why the design has its shape.
-- **An epic** (a whole feature, broken into slices) says "Epic" in its title and carries no state label, so it is never picked up as work; its slices are.
+- **An epic** (a whole feature, broken into slices) says "Epic" in its title and carries no state label, so it is never picked up as work; its slices are. Its body states which part of the project's scope it serves.
 - **A slice's body is its contract**: *Parent* (the epic, if any), *What to build* (behaviour end to end, not layer by layer; no file paths, which go stale), *Acceptance criteria* (each independently checkable), *Out of scope*, *Blocked by* (issue references, or "None"). When discussion changes the contract, rewrite the body rather than leaving the change in comments.
 - `bug` and `enhancement` are optional categories, not states.
 

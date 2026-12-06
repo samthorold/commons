@@ -1,6 +1,6 @@
 # Project knowledge Guide: research
 
-How to brief research, what of it lands, and how a researcher's web tools fail. Detail for [the Project knowledge Guide](../project-knowledge.md#research-lands-as-an-opinion-and-a-signpost); the briefing rules apply its Stance [*domain claims come from sources, not recall*](../project-knowledge.md#stance-domain-claims-come-from-sources-not-recall), whose other rules are in [domain claims](domain-claims.md).
+How to brief research, what of it lands, and how a researcher's web tools fail. Detail for [the Project knowledge Guide](../project-knowledge.md#research-lands-as-an-opinion-and-a-signpost); the briefing rules apply its Stance [*existing thinking is read, not recalled*](../project-knowledge.md#stance-existing-thinking-is-read-not-recalled), whose other rules are in [domain claims](domain-claims.md).
 
 ## Briefing research
 
