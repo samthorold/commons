@@ -1,6 +1,6 @@
 # Map of the Commons
 
-One line per Guide: its Scope (Stack × Archetype). Your Guides are those whose Scope covers what you're working on. Vocabulary: `~/.claude/commons/CONTEXT.md`.
+One line per Guide: its Reach (Stack × Archetype). Your Guides are those whose Reach covers what you're working on. Vocabulary: `~/.claude/commons/CONTEXT.md`.
 
 | Guide | Stack | Archetype |
 |---|---|---|

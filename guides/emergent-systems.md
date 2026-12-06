@@ -1,6 +1,6 @@
 # Emergent systems Guide
 
-**Scope:** Archetype = emergent systems, any Stack. A system is emergent when **the system-level behaviour that matters can't be derived from the actors' rules, only observed by running them**: agent-based models, ecologies, market models, simulations, and the play and training of game-playing agents. Exact code inside such a system (a search function a test can derive) is ordinary code; the Guide applies to the behaviour that emerges from it.
+**Reach:** Archetype = emergent systems, any Stack. A system is emergent when **the system-level behaviour that matters can't be derived from the actors' rules, only observed by running them**: agent-based models, ecologies, market models, simulations, and the play and training of game-playing agents. Exact code inside such a system (a search function a test can derive) is ordinary code; the Guide applies to the behaviour that emerges from it.
 
 How hypotheses about the end state are declared and read is the Project knowledge Guide's end-state Stance; this Guide says what is particular to systems whose hypotheses are about emergent behaviour.
 

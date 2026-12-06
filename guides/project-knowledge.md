@@ -1,6 +1,6 @@
 # Project knowledge Guide
 
-**Scope:** every Stack, every Archetype. The topic is where an Adopter keeps what it knows: its language, its domain, its design and its code, and what never gets written down separately.
+**Reach:** every Stack, every Archetype. The topic is where an Adopter keeps what it knows: its language, its domain, its design and its code, and what never gets written down separately.
 
 Each Stance's *How to apply*, and the Conventions and Known traps for research, live in files under `~/.claude/commons/guides/project-knowledge/`, and each section says when to read its file. Links are relative to this file.
 

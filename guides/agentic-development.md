@@ -1,6 +1,6 @@
 # Agentic development Guide
 
-**Scope:** every Stack, every Archetype. The topic is how agents change a repo: branches, PRs, merging, and agents working in parallel.
+**Reach:** every Stack, every Archetype. The topic is how agents change a repo: branches, PRs, merging, and agents working in parallel.
 
 Each Stance's *How to apply* and the full text of its Why, and the Conventions for one job, live in their own files under `~/.claude/commons/guides/agentic-development/`, and this Guide says when to read each. Links are relative to this file.
 

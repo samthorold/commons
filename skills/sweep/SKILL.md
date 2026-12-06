@@ -70,9 +70,9 @@ Commit removals per Guide, as above.
 
 Every Imported Guide costs context in every session of the Adopter that Imports it, so each Import has to earn its place. For each Archetype or Stack Guide an Adopter Imports (`grep -rn --include=CLAUDE.md "commons/guides/" ~/Projects --exclude-dir=.git --exclude-dir=commons --exclude-dir=worktrees`; the Guides the dotfiles Import for everyone are out of this pass):
 
-- **Does the Adopter sit in the Guide's Scope?** Read the Scope line against what the repo is, from its `CLAUDE.md`, its design and its code, not from its name or Group. A Scope that takes in a kind of project its Stances don't fit is a Revision of the Scope, not a reason to keep the Import.
+- **Does the Adopter sit in the Guide's Reach?** Read the Reach line against what the repo is, from its `CLAUDE.md`, its scope, its design and its code, not from its name or Group. A Reach that takes in a kind of project its Stances don't fit is a Revision of the Reach, not a reason to keep the Import.
 - **Do the Guide's Stances bite there?** Name one place in the repo where each would change a decision. An Import none of whose Stances bites is a candidate to remove, or to narrow to the part of the repo it covers.
-- **Is an Import missing?** An Adopter in a Guide's Scope without its Import is Drift, unless its `CLAUDE.md` records a Deviation.
+- **Is an Import missing?** An Adopter in a Guide's Reach without its Import is Drift, unless its `CLAUDE.md` records a Deviation.
 
 Draft one issue per Adopter whose Imports should change, and open them once the owner agrees, as for Propagation.
 

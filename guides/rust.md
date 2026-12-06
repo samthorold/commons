@@ -1,6 +1,6 @@
 # Rust Guide
 
-**Scope:** Stack = Rust, any Archetype. For a Rust extension inside a Python project (the Python+Rust cell), the Python Guide's *Rust extensions* section adds what that cell needs on top of this Guide.
+**Reach:** Stack = Rust, any Archetype. For a Rust extension inside a Python project (the Python+Rust cell), the Python Guide's *Rust extensions* section adds what that cell needs on top of this Guide.
 
 The default setup for every Rust project. When starting or touching a Rust repo, bring it in line with this, and record the project's own specifics (commands, check names, slow tests, traps) in that repo's `CLAUDE.md`. Reference implementation for the toolchain and hooks: `~/Projects/star-realms-bot` (`rust-toolchain.toml`, `.pre-commit-config.yaml`, `.github/workflows/ci.yml`). Changes to this Guide are Revisions of the Commons: see the commons `README.md`.
 

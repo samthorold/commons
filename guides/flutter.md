@@ -1,6 +1,6 @@
 # Flutter Guide
 
-**Scope:** Stack = Flutter (Dart), any Archetype, including pure Dart packages in a Flutter repo.
+**Reach:** Stack = Flutter (Dart), any Archetype, including pure Dart packages in a Flutter repo.
 
 The default setup for every Flutter project. When starting or touching a Flutter repo, bring it in line with this, and record the project's own specifics (commands, members, traps) in that repo's `CLAUDE.md`. The reference implementation is the Flutter game repo named in the Portfolio. Changes to this Guide are Revisions of the Commons: see the commons `README.md`.
 

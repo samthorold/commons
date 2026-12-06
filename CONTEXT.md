@@ -19,9 +19,9 @@ The Commons holds approach only. Which projects exist, how they group and where 
 | **Procedure** | How to carry out a kind of task. | A Skill (a `SKILL.md` directory). One Procedure, one Skill. |
 | **Lesson** | Something learned in one Adopter that may hold more widely, not yet settled. | A Lesson file in `lessons/` (see `lessons/README.md`). |
 
-**Guide**: a document holding the Conventions and Stances for one Scope. It always states current truth; history lives in git. Write each Stance so that breaking it is recognisable: its one-line *why* is what lets an agent notice a situation where the reason no longer holds.
+**Guide**: a document holding the Conventions and Stances for one Reach. It always states current truth; history lives in git. Write each Stance so that breaking it is recognisable: its one-line *why* is what lets an agent notice a situation where the reason no longer holds.
 
-**One home per rule.** A Guide doesn't restate another Guide: where a rule spans Scopes, it lives in the broadest Guide it holds for, and a narrower Guide supplies only its own facts (e.g. the Stack Guide says which PR publishes a release; the Agentic development Guide says whether it may merge). A copy drifts from its original unseen.
+**One home per rule.** A Guide doesn't restate another Guide: where a rule spans Reaches, it lives in the broadest Guide it holds for, and a narrower Guide supplies only its own facts (e.g. the Stack Guide says which PR publishes a release; the Agentic development Guide says whether it may merge). A copy drifts from its original unseen.
 
 **Skill**: the artefact for a Procedure. A Skill that depends on a Stance links to its Guide rather than restating it. "Skill" names the artefact only, never the knowledge.
 
@@ -36,18 +36,19 @@ Every Known trap ends with **remove when**: the condition under which it stops b
 
 A Stance can point to a choice on another axis (e.g. "discrete event simulation → Rust"). It is still just a Stance; if agents wouldn't reach for that choice unprompted, the Commons isn't clear enough yet.
 
-## Scope: the matrix
+## Reach: the matrix
 
-Scope has two independent dimensions, and they combine.
+**Reach**: which Adopters a Guide applies to. It has two independent dimensions, and they combine.
 
 - **Stack**: a language or tool ecosystem, including combinations (Python, Rust, Python+Rust).
 - **Archetype**: the shape of a system, whatever its subject (discrete event simulation, game search).
 - **Global**: every Stack and every Archetype.
 - **Local**: one Adopter only. Local knowledge stays in that Adopter's own docs, not in the Commons.
 
-Each Guide is pinned to a cell, a row or a column of the Stack × Archetype matrix. Several Guides may share a Scope, each on its own topic: the Global Guide and the Agentic development Guide are both any × any. A topic is not a third dimension; Scope still says only which Adopters a Guide applies to. An Adopter's Guides are every Guide whose row or column covers its cell.
+Each Guide is pinned to a cell, a row or a column of the Stack × Archetype matrix. Several Guides may share a Reach, each on its own topic: the Global Guide and the Agentic development Guide are both any × any. A topic is not a third dimension; Reach still says only which Adopters a Guide applies to. An Adopter's Guides are every Guide whose row or column covers its cell.
+*Avoid:* scope, which is what a project is for (below).
 
-**Map**: one line per Guide giving its name and Scope (`MAP.md`). Always loaded, and tiny: it lets an agent address a Lesson and see when its cell has no Guide.
+**Map**: one line per Guide giving its name and Reach (`MAP.md`). Always loaded, and tiny: it lets an agent address a Lesson and see when its cell has no Guide.
 
 ## Adopters
 
@@ -59,7 +60,7 @@ Each Guide is pinned to a cell, a row or a column of the Stack × Archetype matr
 
 **Drift**: an *unrecorded* departure from something declared. Two cases:
 - For an Adopter and the Commons: a gap where the Adopter is behind a Guide. (Recorded, it is a Deviation.)
-- For a system design: a declared value (a reading rule, an instrument, a review interval) that changed without a change to the system design. (With one, it is part of revising the end state; see *End states and hypotheses*.)
+- For a project: work its scope doesn't serve. (A change the owner makes to the scope is not Drift; see *Scope*.)
 
 Drift is a state you observe, not a work item; what an Adopter does about it is its own workflow.
 
@@ -97,28 +98,18 @@ Four **Signals**, each needing only the context an agent already has:
 - **Gap**: a decision the Adopter's own Guides didn't cover, which another Adopter would face too. (Whether some *other* Guide covers it is for the Promoter to check.)
 - **Trap**: something cost time, and the cause isn't specific to this Adopter. (Once promoted it becomes a Known trap, or better, something higher up the ladder.)
 
-The filter: *would this hold for another Adopter in the same cell, row or column?* If not, it's Local. The **Address** is the narrowest Guide whose Scope explains why the Lesson is true; if nothing fits, the Gap may be a missing Guide.
+The filter: *would this hold for another Adopter in the same cell, row or column?* If not, it's Local. The **Address** is the narrowest Guide whose Reach explains why the Lesson is true; if nothing fits, the Gap may be a missing Guide.
 
 Detection is best done as a separate pass at a natural checkpoint (e.g. the end of a PR) rather than continuous vigilance. Missing a Lesson is cheap, because a real one recurs; a false one is filtered at Promotion.
 
-## End states and hypotheses
+## Scope
 
-How an Adopter's system design says where it is going when that can't be known for sure.
+What an Adopter is for, and what everything in it comes from.
 
-**End state**: what the system is meant to become, as its system design states it now. Always uncertain. It is either a **draft**, while the owner is still designing it and its hypotheses and reading rules are rewritten freely with the design, or **declared**, once the owner hands the design over to be worked on. Declared, it moves only when a hypothesis resolves, and only as a change to the system design. Only the owner moves it between the two, and a concept found wrong sends it back to draft.
-*Avoid:* goal, target, vision.
+**Scope**: a project's purpose: the one thing it exists for. The owner sets it, and it is agreed at the project's outset, before work on it starts. It is a purpose, never a Stance or a modelling strategy ("behaviour emerges, nothing hardcoded" is a Stance being followed, not a scope). Everything in the project comes from it: how far its domain reaches, its design, its epics and issues, and the scope of each session worked on it. It lives in the Adopter's `docs/scope.md`, Imported from its `CLAUDE.md`.
+*Avoid:* goal, vision, end state, central hypothesis; and, for which Adopters a Guide applies to, Reach.
 
-**Hypothesis**: something a part of the end state rests on that isn't known to hold yet. The system design states it in the present tense, with no status. It names the part of the end state it hangs from, and it has its own test.
-*Avoid:* belief, claim, assumption.
-
-**Reading rule**: what a hypothesis's test must show for the hypothesis to be *supported*, *refuted* or *undecided*, including how it treats the instrument's error. It is declared before any reading it judges.
-*Avoid:* threshold, success criterion.
-
-**Reading**: one run of a test, judged by the reading rule in force when it ran, and true of the implementation it ran on. A reading stands alone: it isn't pooled with an earlier undecided one to reach a status.
-
-**Due**: a hypothesis that needs a reading. Either it has none under its current reading rule, its review interval (*N*) has passed, or what it was read on has changed. Due hypotheses are reviewed before any other change: read now, deferred with a reason, or the design revised.
-
-**Register**: the status of every hypothesis (supported, refuted, undecided, due), with its last reading. It is kept apart from the domain and the system design, and derived from tests and readings rather than written by hand; a declared end state needs one that can be derived. Status lives here and nowhere else. *Supported* means only that the hypothesis has survived its tests so far.
+**Hypothesis-type scope**: a scope whose purpose is to test a hypothesis, as an exploratory project's is; a scope may equally be to build something (a given game). It states, before the work starts, what would prove the hypothesis and what would refute it, and the project is complete when the hypothesis is proven or refuted.
 
 ## The Portfolio (outside the Commons)
 

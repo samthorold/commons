@@ -1,6 +1,6 @@
 # Web apps Guide
 
-**Scope:** Archetype = web apps, any Stack. A web app is an application people use through a browser, served by the project itself. A service with only a JSON API is not one; it would be its own Archetype.
+**Reach:** Archetype = web apps, any Stack. A web app is an application people use through a browser, served by the project itself. A service with only a JSON API is not one; it would be its own Archetype.
 
 The Stack's Guide covers tooling; this Guide covers the shape of the app: how it runs and is configured, its layers, its hypermedia UI, its storage and how it's tested.
 

@@ -1,6 +1,6 @@
 # Global Guide
 
-**Scope:** every Stack, every Archetype.
+**Reach:** every Stack, every Archetype.
 
 Conventions used only for one job (setting up a repo, changing its settings, CI or hooks, writing files that are checked back) live in their own files under `~/.claude/commons/guides/global/`, and each section says when to read its file. Links are relative to this file.
 

@@ -1,6 +1,6 @@
 # Python Guide
 
-**Scope:** Stack = Python (and the Python+Rust cell, under *Rust extensions*), any Archetype.
+**Reach:** Stack = Python (and the Python+Rust cell, under *Rust extensions*), any Archetype.
 
 The default setup for every Python project. When starting or touching a Python repo, bring it in line with this, and record the project's own specifics (commands, check names, versions, traps) in that repo's `CLAUDE.md`. Reference implementations: `~/Projects/py-ev` (single Python version) and `~/Projects/superenums` (Python version matrix, multiple type checkers). Copy files from them rather than rewriting from memory. Changes to this Guide are Revisions of the Commons: see the commons `README.md`.
 
