@@ -26,7 +26,7 @@ The rules are the Project knowledge Guide's [system design](~/.claude/commons/gu
 
 - **No chronology.** Don't record how the design evolved, which mechanism superseded which, or what the previous iteration was. Describe the current design as if it had always been this way.
 - **No "considered options" log.** The reasoning for the chosen design (including why alternatives fail) belongs woven into the prose as present-tense justification — not as a separate list of rejected candidates with verdicts.
-- **No decision metadata.** No status fields, dates, supersession links, or "we decided" framing. The doc is a description of the system, not a record of a meeting. A hypothesis's status is in the register, never here.
+- **No decision metadata.** No status fields, dates, supersession links, or "we decided" framing. The doc is a description of the system, not a record of a meeting.
 
 When the design changes, change the doc to describe the new present and delete the obsolete description. Version control holds the history; the doc holds the truth as it stands.
 
@@ -36,18 +36,10 @@ When the design changes, change the doc to describe the new present and delete t
 - **Implementation details** (data structures, algorithms, concrete parameter values, file layout) belong in the code, not here. A system-design doc names a functional form and why it has that shape; it does not pin the constant or choose the container.
 - **Language** (what a term means) belongs in `CONTEXT.md`. Use the canonical terms here; don't redefine them.
 
-## The end state and its hypotheses
+## The scope
 
-The Project knowledge Guide's Stance *the system design states its end state as hypotheses* says what this section is for, and its [end state](~/.claude/commons/guides/project-knowledge/end-state.md) how hypotheses and their reading rules are written, read and revised; the terms are in the Commons' `CONTEXT.md` (*End states and hypotheses*). Its shape:
-
-- **Whether it is a draft or declared**, in its first line: the one stage marker the section carries, set only by the owner.
-- **The end state as a tree of parts**, from the system's purpose at the top down to the mechanisms that realise each part. Where the design already maps phenomena or features to mechanisms (a coverage map), that map is the tree.
-- **Under each part, its hypotheses**, in the present tense. Where the domain is sourced, each is a domain phenomenon the model should reproduce.
-- **Beside each hypothesis, its reading rule**: the test that reads it, the panel or size (or stopping rule), what counts as supported, refuted and undecided, how the instrument's error is computed and treated, and the derivation of any threshold of our own. Plus the review interval, and which mechanisms make it Due when they change.
-- **Nothing about status.** No "holds", "failed", "the null", last readings or dates: those are the register's.
-
-Once declared, a refuted hypothesis changes this section, in the same change that records the reading in the register. In draft, the section is rewritten freely with the design.
+The design doesn't restate the project's purpose: it lives in `docs/scope.md` (the Project knowledge Guide's *scope comes first*), and the design refers to it. Each load-bearing mechanism is there because the scope needs it, and its justification can say which part of the scope it serves.
 
 ## A note on parameter values
 
-Where parameter values and a reading rule's declared values live is in [system design](~/.claude/commons/guides/project-knowledge/system-design.md). The design layer describes the *form* of a cost or flow and why it has that form; the values that make it concrete are found and tuned downstream.
+Where parameter values live is in [system design](~/.claude/commons/guides/project-knowledge/system-design.md). The design layer describes the *form* of a cost or flow and why it has that form; the values that make it concrete are found and tuned downstream.

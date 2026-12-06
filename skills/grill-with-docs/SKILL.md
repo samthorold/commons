@@ -5,7 +5,7 @@ description: Grilling session about a plan that belongs to a repo: challenges it
 
 <what-to-do>
 
-Interview me relentlessly about every aspect of this plan until we reach a shared understanding. Walk down each branch of the design tree, resolving dependencies between decisions one-by-one.
+First agree this grill's scope with me: what it is for, derived from the project's scope (`docs/scope.md`; Project knowledge Guide, *scope comes first*). Then interview me relentlessly about everything inside that scope until we reach a shared understanding. Walk down each branch of the design tree it covers, resolving dependencies between decisions one-by-one; a branch outside it is left alone.
 
 Ask only what needs me. A question you can answer confidently from the Commons, the repo's docs or the domain's sources, answer it yourself, write it where it belongs, say so, and carry on. For each question you do ask, give a light recommendation. If the questions keep getting reshaped instead of answered, the concepts themselves are in question: switch to `/open-session`.
 
@@ -97,14 +97,13 @@ When domain relationships are being discussed, stress-test them with specific sc
 
 The project's Archetype Guide (e.g. for discrete event simulation), where there is one, says how systems of this shape are generally approached, whatever the Stack. When the design departs from one of its Stances, say so: "The Guide's Stance is X; you're proposing Y — is this a Deviation?" A departure the owner keeps is recorded as a Deviation, with its reason, in the repo's `CLAUDE.md`. If the project's cell has no Archetype Guide yet, a decision another project of the same shape would face is a Gap (`~/.claude/commons/CONTEXT.md`, *Recognising a Lesson*).
 
-### Challenge against the end state
+### Challenge against the scope
 
-The design states its end state as hypotheses (the Project knowledge Guide's Stance, applied in [end state](~/.claude/commons/guides/project-knowledge/end-state.md); format in [SYSTEM-DESIGN-FORMAT.md](./SYSTEM-DESIGN-FORMAT.md)). If the end state is declared, start from the register's Due rows, not from the last result; if it is a draft, its hypotheses are design to be grilled like the rest. A concept found wrong in a declared design is the owner's call to take it back to draft: say so, and don't rewrite its hypotheses unasked. Then, as the session goes:
+Everything in the design comes from the project's scope (`docs/scope.md`; the Project knowledge Guide's *scope comes first*, applied in [scope](~/.claude/commons/guides/project-knowledge/scope.md)). As the session goes:
 
-- A new mechanism: "Which part of the end state does this serve?" One that serves none is there for a local reason.
-- A new hypothesis: what's its source, its test, its reading rule (supported, refuted, undecided, with the error) and its review interval? One with no source is a candidate to drop.
-- A changed threshold, panel or instrument: is the design changing with it? If not, it's Drift. Say so: "That moves the line after the reading — what in the design changed?"
-- A design with no end state yet: the session that writes one starts from what the design already maps (phenomena to mechanisms, features to components), takes hypotheses and ranges from the domain, and leaves every register row Due.
+- A new mechanism, domain area or feature: "Which part of the scope does this serve?" One that serves none is Drift, whatever its merits: say so, and leave it out.
+- For a hypothesis-type scope, a change that would move what proves or refutes the hypothesis after the work has started: say so. "That moves the line after the result — is the scope changing?" Only the owner changes the scope.
+- A project with no `docs/scope.md` yet: the grill stops and the owner sets the scope first; the design can't be grilled against nothing.
 
 ### Cross-reference with code
 

@@ -50,6 +50,10 @@ A plan with more than one slice gets an epic (Global Guide, *Issues*): a parent 
 <epic-template>
 Title: `Epic: <feature>`
 
+## Scope
+
+Which part of the project's scope (`docs/scope.md`) this feature serves, in a sentence. A feature that serves none of it isn't published: it's Drift (Project knowledge Guide, *scope comes first*).
+
 ## Problem
 
 The problem, from the user's perspective.
