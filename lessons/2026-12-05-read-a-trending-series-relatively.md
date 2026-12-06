@@ -1,5 +1,5 @@
 ---
-address: guides/project-knowledge/end-state.md
+address: guides/emergent-systems/runs.md   # readdressed from the removed end-state detail: it is about reading the model against real figures (portfolio#51)
 origin: samthorold/rinsanity#151
 signal: gap
 ---

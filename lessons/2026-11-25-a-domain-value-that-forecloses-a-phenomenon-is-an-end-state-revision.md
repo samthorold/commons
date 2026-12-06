@@ -1,5 +1,5 @@
 ---
-address: guides/emergent-systems/substrate-is-part-of-the-end-state.md
+address: guides/emergent-systems/substrate-is-the-immutable-laws.md   # readdressed when the Stance was restated (portfolio#51)
 origin: samthorold/explorers#923
 signal: gap
 waiting: the grill on the substrate Stance (portfolio#47)

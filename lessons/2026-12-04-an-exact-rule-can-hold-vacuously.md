@@ -1,5 +1,5 @@
 ---
-address: guides/project-knowledge/end-state.md
+address: guides/emergent-systems/substrate-is-the-immutable-laws.md   # readdressed from the removed end-state detail: an exact substrate test can pass vacuously (portfolio#51)
 origin: samthorold/rinsanity#120
 signal: gap
 ---

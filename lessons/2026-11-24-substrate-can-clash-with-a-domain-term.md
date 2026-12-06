@@ -1,5 +1,5 @@
 ---
-address: guides/emergent-systems.md#stance-the-substrate-is-a-part-of-the-end-state
+address: guides/emergent-systems.md#stance-the-substrate-is-the-immutable-laws-the-agents-act-within
 origin: samthorold/explorers#871
 signal: gap
 waiting: the grill on the substrate Stance (portfolio#47)

@@ -1,5 +1,5 @@
 ---
-address: guides/emergent-systems/substrate-is-part-of-the-end-state.md   # readdressed by the 2026-12-03 Sweep: the stand-in's strength can't be derived from its budget, only observed by play, and a reading inherits it like any substrate error
+address: guides/emergent-systems/runs.md   # readdressed: a reduced copy is an instrument, not the substrate, now the substrate is the immutable laws (portfolio#51)
 origin: samthorold/py-minimax-games#231
 signal: trap
 waiting: the grill on the substrate Stance (portfolio#47)
