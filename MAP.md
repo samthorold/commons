@@ -13,5 +13,6 @@ One line per Guide: its Reach (Stack × Archetype). Your Guides are those whose 
 | [Emergent systems](guides/emergent-systems.md) | any | emergent systems: behaviour that can't be derived from the actors' rules, only observed by running them |
 | [Web apps](guides/web-apps.md) | any | web apps: used through a browser, served by the project |
 | [Model calls](guides/model-calls.md) | any | apps whose acts call a language model: behaviour that comes from the model's judgement, observed by running it |
+| [Ventures](guides/ventures.md) | any | ventures: projects whose scope is a business, at strategy level |
 
-**Known Gaps** (no Guide yet): the Go Stack; the ventures Archetype (projects whose aim is a business). Lessons in these areas still go to `lessons/`, addressed to the missing Guide.
+**Known Gaps** (no Guide yet): the Go Stack. Lessons in this area still go to `lessons/`, addressed to the missing Guide.
