@@ -17,12 +17,18 @@ Each Stance's *How to apply* and the full text of its Why, and the Conventions f
 
 - **Stance:** the substrate (the physics, the loss engine, the game engine) is the immutable set of laws within which the agents operate, and it brings about no emergent property itself: emergent properties come from the agents acting within it. Its behaviour is therefore derivable, and it is checked by exact tests on every change (a claim never exceeds its sum insured; energy is conserved), before any emergent finding counts. Anything that can only be stated as a direction (a population recovers after a shock) is emergent: it belongs to the agents, not the substrate.
 - **Why:** an emergent finding inherits every error in what it emerges from, and nothing read off the finding can tell.
-- **How to apply:** before changing the substrate, adding a law to it, or deciding whether a mechanism belongs to the substrate or to the agents, read [the substrate is the immutable laws](emergent-systems/substrate-is-the-immutable-laws.md).
+- **How to apply:** before changing the substrate, adding a law to it, putting a mechanism behind a switch, or deciding whether a mechanism belongs to the substrate or to the agents, read [the substrate is the immutable laws](emergent-systems/substrate-is-the-immutable-laws.md).
 - **What would change our mind:** a substrate whose laws can't be checked exactly (a stochastic engine whose only check is statistical), where its tests have to be statistical too.
+
+## Testing an emergent model
+
+- **Two lanes.** The **fast lane** is the hooks, run in CI, and gates a merge. The **phenomenon lane** runs the model over a seed panel, outside CI, and records readings; it never asserts and never gates. *Why:* any change to the model moves every trajectory, so a test that reads an emergent property can fail with nothing wrong, and a reading outside its line is a finding about the design, not a regression.
+- **The fast lane reads only what is exact on any trajectory**: the substrate's laws, and wiring whose case is built into the fixture so it can't fail to arise (a founder with no capital never writes), never a property of one chosen seed's run. Show an exact check can fail by breaking the model on purpose before trusting it. Widening a seed or a bar until a test passes again fits the test to the result. An exact invariant checked only inside a phenomenon run is moved to, or duplicated in, a fast test, so it keeps gating.
+- **A phenomenon reading collects every seed before it records**, so one seed outside its line can't stop the reading being stored, and each reading names the commit it was read on, so one left over from an earlier run can't pass as current.
 
 ## Running the model for readings
 
-- **Before comparing options on shared seeds, sizing or briefing a sweep of runs, or reading the model or one of its inputs against real figures, read [runs](emergent-systems/runs.md).** It decides that a shared seed's draws are keyed by item, so they stay aligned once runs diverge; that a sweep is sized by a pilot of its worst cell run to its settled state; and that a reading against real figures first checks its mechanism is live, and draws its range as a stated allowance around the sources, relative to a series' own baseline where that trends.
+- **Before comparing options on shared seeds, standing a cheaper copy of a player in for it, sizing or briefing a sweep of runs, or reading the model or one of its inputs against real figures, read [runs](emergent-systems/runs.md).** It decides that a shared seed's draws are keyed by item, so they stay aligned once runs diverge; that a cheaper copy of a player is played against the player before an instrument relies on it; that a sweep is sized by a pilot of its worst cell run to its settled state; and that a reading against real figures first checks its mechanism is live, and draws its range as a stated allowance around the sources, relative to a series' own baseline where that trends.
 
 ## Lessons
 

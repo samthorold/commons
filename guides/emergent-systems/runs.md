@@ -1,12 +1,18 @@
 # Emergent systems Guide: running the model for readings
 
-Conventions for three jobs: comparing options on shared seeds, sizing a sweep of runs, and reading the model against real figures. Detail for [the Emergent systems Guide](../emergent-systems.md#running-the-model-for-readings).
+Conventions for four jobs: comparing options on shared seeds, standing a cheaper copy of a player in for it, sizing a sweep of runs, and reading the model against real figures. Detail for [the Emergent systems Guide](../emergent-systems.md#running-the-model-for-readings).
 
 ## Comparing options on shared seeds
 
 - Running two options forward on the same seeds (common random numbers) cancels their shared luck only while the draws land on the same things. Once the runs differ by one item (one card bought instead of another, one actor added), a draw over a collection (a shuffle, a sample of hidden states or of actors) picks different items from the same seed, and most of the variance comes back.
 - Reseeding a sampler per decision doesn't fix it: it aligns the draw, not what it is drawn over. Key each item's draw by its identity instead (each item's place in a shuffle from a hash of the seed and the item), in every sampler the comparison passes through.
+- This is for options within one commit. Readings aren't compared across commits, so randomness isn't split into streams to keep trajectories aligned through a change: a change that matters diverges them anyway, a slightly larger panel buys the same precision with no rule for every slice to keep, and what a change did is read from what the run records.
 - Measure how much the pairing cancels (the variance of the paired difference against independent seeds), split by whether the options diverge, rather than assuming it: one measurement found keyed shuffles cut it to 0.3 of independent for options that stayed alike but only to about 0.7 for options that diverged.
+
+## Standing a cheaper copy of a player in for it
+
+- An instrument that stands a reduced-budget copy of a player in for the player (a rollout policy, a regret reference, a sparring partner) reads the copy, not the player, and cutting a budget doesn't weaken it evenly: in one sampled-worlds planner, one sampled world lost 10–12 points of win chance against the full player at any search budget, while a quarter of the states lost about 6.5.
+- So play the copy against the player it stands for before trusting the instrument, record the match beside its sizing, and choose which budget to cut by that match, not by which cut saves the most time.
 
 ## Sizing a sweep
 
