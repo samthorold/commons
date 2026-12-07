@@ -2,7 +2,7 @@
 
 **Reach:** Stack = Rust, any Archetype. For a Rust extension inside a Python project (the Python+Rust cell), the Python Guide's *Rust extensions* section adds what that cell needs on top of this Guide.
 
-The default setup for every Rust project. When starting or touching a Rust repo, bring it in line with this, and record the project's own specifics (commands, check names, slow tests, traps) in that repo's `CLAUDE.md`. Reference implementation for the toolchain and hooks: `~/Projects/star-realms-bot` (`rust-toolchain.toml`, `.pre-commit-config.yaml`, `.github/workflows/ci.yml`). Changes to this Guide are Revisions of the Commons: see the commons `README.md`.
+The default setup for every Rust project. When starting or touching a Rust repo, bring it in line with this, and record the project's own specifics (commands, check names, slow tests, traps) in that repo's `CLAUDE.md`. Reference implementation for the toolchain, hooks and CI of a pure Rust repo: `~/Projects/rinsanity` (`rust-toolchain.toml`, `Cargo.toml`, `.pre-commit-config.yaml`, `.github/workflows/ci.yml`). A Rust extension inside a Python repo follows `~/Projects/star-realms-bot` instead (Python Guide, *Rust extensions*), whose hooks run through `uv run`. Changes to this Guide are Revisions of the Commons: see the commons `README.md`.
 
 Conventions used for one job live in files under `~/.claude/commons/guides/rust/`, and each section says when to read its file. Links are relative to this file.
 
