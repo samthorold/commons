@@ -28,6 +28,7 @@ Conventions used only for one job (setting up a repo, changing its settings, CI 
 ## Known traps
 
 - `actionlint-py` ships only an sdist that downloads the binary on build. On macOS with python.org Python that fails with `CERTIFICATE_VERIFY_FAILED` until `Install Certificates.command` has run; one-off workaround `SSL_CERT_FILE=/etc/ssl/cert.pem` before the install. *Remove when:* actionlint-py ships wheels, or the Guides drop it for another way to get actionlint.
+- **Tests run as a pre-commit hook inherit git's `GIT_INDEX_FILE`** (and in some setups `GIT_DIR`), and so does every subprocess they start. A test, or code under test, that runs `git` against another repository (a temporary repo in the test's directory, a checkout the program finds) then reads or writes the outer repo's index: it passes under a plain test run and fails or corrupts state only during a commit. Clear the `GIT_*` variables from the environment of any git subprocess aimed at another repo. *Remove when:* pre-commit clears them before running hooks (it doesn't today, since some hooks need them).
 - pre-commit only sees tracked files: stage a new file before expecting a hook (e.g. shellcheck) to check it. *Remove when:* pre-commit checks untracked files (by design it doesn't, so probably never).
 
 ## Lessons
