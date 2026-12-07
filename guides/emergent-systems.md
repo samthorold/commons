@@ -22,7 +22,7 @@ Each Stance's *How to apply* and the full text of its Why, and the Conventions f
 
 ## Running the model for readings
 
-- **Before comparing options on shared seeds, or sizing or briefing a sweep of runs, read [runs](emergent-systems/runs.md).** It decides that a shared seed's draws are keyed by item, so they stay aligned once runs diverge, and that a sweep is sized by a pilot of its worst cell run to its settled state.
+- **Before comparing options on shared seeds, sizing or briefing a sweep of runs, or reading the model or one of its inputs against real figures, read [runs](emergent-systems/runs.md).** It decides that a shared seed's draws are keyed by item, so they stay aligned once runs diverge; that a sweep is sized by a pilot of its worst cell run to its settled state; and that a reading against real figures first checks its mechanism is live, and draws its range as a stated allowance around the sources, relative to a series' own baseline where that trends.
 
 ## Lessons
 

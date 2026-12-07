@@ -2,6 +2,7 @@
 address: guides/emergent-systems.md
 origin: samthorold/rinsanity#191
 signal: trap
+waiting: the grill on the substrate Stance and how an emergent model is tested (portfolio#47)
 ---
 
 A change that adds random draws to a seeded simulation's single shared generator shifts every draw after them, so every later event on every seed moves. Fast tests pinned to one seed's trajectory then break for reasons unrelated to the change. Here, a new set of belief-side draws (each agent's sampled view of attritional losses) broke an insolvency-path test, the guarantee-fund tests and an adverse-development test.

@@ -2,6 +2,7 @@
 address: guides/emergent-systems.md
 origin: samthorold/rinsanity#114
 signal: gap
+waiting: the grill on the substrate Stance and how an emergent model is tested (portfolio#47)
 ---
 
 In an emergent model, a small mechanism change moves every trajectory: a levy of 0.38% of premium changed every seed's run. Two kinds of test then fail with nothing wrong:
