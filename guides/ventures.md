@@ -6,6 +6,13 @@ This Guide is strategy level only: how a venture sets its course and judges it. 
 
 Where a Stance has more than its condensed text, its *How to apply* and the full text of its Why live in a file under `~/.claude/commons/guides/ventures/`, and this Guide says when to read it. Links are relative to this file.
 
+## Stance: the strategy is worked as Rumelt's kernel
+
+- **Stance:** a venture's strategy is written as Richard Rumelt's kernel: a diagnosis of the challenge that names its crux (the most important part that can be addressed), a guiding policy for dealing with it, and coherent actions that carry the policy out. Goals, ambitions and lists of priorities are not a strategy.
+- **Why:** a strategy that doesn't name what makes the challenge hard can't be checked, and the easy failure, for an agent most of all, is a fluent list of targets and to-dos.
+- **How to apply:** when writing, revising or reviewing a venture's strategy, or setting its objectives, read [the kernel](ventures/the-kernel.md).
+- **What would change our mind:** kernels that read well but lead to no better decisions than a plain goal and plan; or evidence that the kernel misleads small or one-person businesses, which the books' examples barely cover.
+
 ## Stance: the exit shapes the structure from the outset
 
 - **Stance:** when a venture's goal is an exit, the exit shapes its structure from the start: the entity, the equity, and the data and accounts a buyer can take over. The exit can decide the vehicle itself.
