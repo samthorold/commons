@@ -33,7 +33,7 @@ Before cutting a release, touching the version, or changing `release.yml`, read 
 ## Rust extensions
 
 Decides how a Rust extension sits in a Python repo (maturin's mixed layout under `rust/`, stubs, hooks, CI, wheels) and how it is tested against the Python reference.
-Before adding a Rust extension to a Python project, or changing its build, hooks, CI, release or differential tests, read [Rust extensions](python/rust-extensions.md).
+Before adding a Rust extension to a Python project, editing its Rust code, or changing its build, hooks, CI, release or differential tests, read [Rust extensions](python/rust-extensions.md).
 
 ## Lessons
 
