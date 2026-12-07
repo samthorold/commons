@@ -41,12 +41,14 @@ A Stance can point to a choice on another axis (e.g. "discrete event simulation 
 **Reach**: which Adopters a Guide applies to. It has two independent dimensions, and they combine.
 
 - **Stack**: a language or tool ecosystem, including combinations (Python, Rust, Python+Rust).
-- **Archetype**: the shape of a system, whatever its subject (discrete event simulation, game search).
+- **Archetype**: the kind of project, by the shape of what its scope has it build or model, whatever its subject: a system (discrete event simulation, game search) or a business (a venture).
 - **Global**: every Stack and every Archetype.
 - **Local**: one Adopter only. Local knowledge stays in that Adopter's own docs, not in the Commons.
 
 Each Guide is pinned to a cell, a row or a column of the Stack × Archetype matrix. Several Guides may share a Reach, each on its own topic: the Global Guide and the Agentic development Guide are both any × any. A topic is not a third dimension; Reach still says only which Adopters a Guide applies to. An Adopter's Guides are every Guide whose row or column covers its cell.
 *Avoid:* scope, which is what a project is for (below).
+
+**Venture**: a project whose scope is a business, possibly selling software, possibly physical goods. The venture project holds the business's strategy. A product it needs built (a game, an app) is a project of its own, in its own cell, and doesn't Adopt the ventures Archetype.
 
 **Map**: one line per Guide giving its name and Reach (`MAP.md`). Always loaded, and tiny: it lets an agent address a Lesson and see when its cell has no Guide.
 
