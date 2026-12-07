@@ -67,6 +67,7 @@ Mark this issue's task `in_progress` via `TaskUpdate`. Then read the issue body 
 - **Actionable**: the issue describes a concrete change that can be implemented and tested. → Delegate to sub-agent (Step 2).
 - **Already done**: the feature/fix already exists in the codebase. → Close with a comment explaining why, mark the task `completed`, move to next issue.
 - **Unclear**: not enough detail to implement. → Post a comment saying what design is missing; move the issue from `ready` to `needs-design`; mark the task `completed` (it's been processed), move to next issue. Issues sequenced after it may need re-planning.
+- **Lands elsewhere, as prose**: the change is prose (a Guide, a doc, a Stance distilled from research) in a repo that commits straight to `main` with no PRs (the Commons, the dotfiles), often not the repo tracking the issue. → Steps 2 and 3 don't fit: there is no test to write first ([test-first](~/.claude/commons/guides/agentic-development/test-first.md)) and no PR to merge. Write the change yourself, or brief a researcher first when it rests on sources ([research](~/.claude/commons/guides/project-knowledge/research.md)), and commit it to that repo under its own commit rule. Then close the issue with a comment naming the commit, and mark the task `completed`.
 
 **If the issue re-records model runs** (the Model calls Guide), read its [changing an act](~/.claude/commons/guides/model-calls/changing-an-act.md) before briefing: it says what the brief's budget holds, which runs need the owner's say up front, and which re-recording criteria aren't ready (such an issue is **Unclear**, above). A run the owner has said yes to goes into the brief with its cap, and one needed mid-run is a run the orchestrator makes itself ([agents in parallel](~/.claude/commons/guides/agentic-development/agents-in-parallel.md), *an act gated on the owner's say*). The brief names the Model calls detail files for the sub-agent to read.
 
@@ -241,8 +242,8 @@ When all issues have been processed, report a summary:
 
 - **Parallel where independent, sequential where dependent.** Sequence only on design dependence, not on shared files. Merges are always one at a time.
 - **One worktree per sub-agent.** Never let two agents share a checkout.
-- **Always delegate implementation.** The orchestrator assesses, plans and merges. The sub-agents implement.
-- **Implementation goes through `/tdd`, always.** The sub-agent invokes it with the Skill tool. This is the Agentic development Guide's test-first Stance; parallelism is a judgement call, TDD is not.
+- **Always delegate implementation.** The orchestrator assesses, plans and merges. The sub-agents implement. The exception is prose landing straight on another repo's `main` (Step 1), which the orchestrator writes.
+- **Implementation goes through `/tdd`, always.** The sub-agent invokes it with the Skill tool. This is the Agentic development Guide's test-first Stance; parallelism is a judgement call, TDD is not. Prose isn't implementation: it has no test to write first.
 - **Squash-merge only, on green.** Keep main's history clean.
 - **Check before implementing.** If the issue looks already resolved, verify before closing.
 - **Respect the domain.** Use vocabulary from CONTEXT.md and honor the documented system design.
