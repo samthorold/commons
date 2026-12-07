@@ -1,5 +1,5 @@
 ---
-address: dotfiles claude/CLAUDE.md#permissions--allowlists-claude-code
+address: dotfiles claude/harness/agents.md
 origin: samthorold/go-slow#387
 signal: trap
 ---

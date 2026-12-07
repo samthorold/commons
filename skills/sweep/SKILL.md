@@ -25,7 +25,7 @@ The owner is present, so give every verdict as a recommendation the run acts on 
    grep -r --exclude=README.md "^address:" ~/Projects/commons/lessons/
    ```
 
-   Commands here search directories rather than globs: the Bash tool runs zsh, where a glob that matches nothing fails the whole command (dotfiles `CLAUDE.md`, *Environment*).
+   Commands here search directories rather than globs: the Bash tool runs zsh, where a glob that matches nothing fails the whole command (dotfiles `CLAUDE.md`, *Every Bash call*).
 
    A Lesson addressed to a detail file (`guides/<guide>/<file>.md`) is in its Guide's group. Skip Lessons with a `waiting:` line whose condition still isn't met, and list them separately. A Lesson whose text sets its own condition ("promote once…") without a `waiting:` line is waiting too: add the line.
 3. **Present the plan**: the Guides in order of how many Lessons each has, most first. Flag a Guide with **three or more Lessons on one Stance**, or Lessons that contradict the Guide rather than add to it: that is a Guide still taking shape, and promoting one Lesson at a time would patch it over and over. Many Lessons on separate items are not a cluster; promote them. For a flagged Guide, recommend a `needs-design` issue for a grill (on the Portfolio repo, since it spans Adopters), with the Lessons listed, instead of promoting them here. A Lesson that arrives for a Guide already waiting on a grill is added to that issue. The owner may take the grill there and then. For a large inbox, include the groups it splits into (*Parallel run*).
@@ -58,7 +58,7 @@ An inbox too large for one session (both Sweeps of 50 or more Lessons have neede
 
 ## Known traps
 
-Every Known trap in the Guides, in their detail files (some have a `## Known traps` section of their own; `grep -rln "Remove when" ~/Projects/commons/guides` lists every file with a trap), and in the dotfiles `CLAUDE.md`:
+Every Known trap in the Guides, in their detail files (some have a `## Known traps` section of their own; `grep -rln "Remove when" ~/Projects/commons/guides` lists every file with a trap), and in the dotfiles (`claude/CLAUDE.md` and the files under `claude/harness/`):
 
 - **Is its *remove when* met?** Check it against the world rather than recall: the installed tool's version, the upstream issue's state. If met, remove the trap (a Revision).
 - **Is its cause still right?** For a harness or machine trap, check the stated cause against the live environment (which shell the Bash tool runs, which version is installed), not only its *remove when*: a fix can work for the wrong reason, and the wrong reason hides the cause's other consequences.
